@@ -1,23 +1,19 @@
 import logo from './logo.svg';
 import './App.css';
+import Mynav from './component/Mynav';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import Myheader from './component/Myheader';
+import Mybody from './component/Mybody';
+import Myfooter from './component/Myfooter';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="App" style={{margin:"30px 200px"}}>
+    <Mynav/>
+    <Myheader/>
+    <Mybody/>
+    <Myfooter/>
+
     </div>
   );
 }
